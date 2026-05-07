@@ -104,17 +104,4 @@ docker compose --project-name test --project-directory . -f tests/docker-compose
 ```
 <br/>
 
-# Contribution Areas
-There are many aspects to be further improved and features to be added:
--   Add `just` to improve commands.
--   Bake application files into Docker images instead of using volume mounts for better performance and immutable infrastructure.
--   Improve error message consistency between codes and tests.
--   Improve `command` attribute of containers by replacing hard-coded values with variables.
--   Improve `clickhouse_table_schema.sql` by replacing hard-coded values with variables (similar to `clickhouse_connector_configuration.json`).
--   Code improvements like creating a function to get ClickHouse client (similar to `get_minio_client`), so it would be cleaner and more testable.
--   Improve error handling and avoid catching exceptions blindly. 
--   Switch to `SASL_SSL` from `PLAINTEXT`.
--   Refactor shared logic (e.g., client initializations) into common utility modules to adhere to the DRY principle.
--   Simulate and handle service failures.
--   Implement a Dead-Letter Queue (DLQ) in Kafka Connect and the producer to handle malformed or problematic messages gracefully.
--   Event-Driven approach instead of REST API for reporting the analysis result.
+
